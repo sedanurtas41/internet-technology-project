@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- This makes the website scale correctly on phones and tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sedanur Taş - Movies and TV Series</title>
+    <!-- Connect the HTML file with the CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER WITH NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <!-- Simple text logo with your name -->
+            <div class="logo">Sedanur Taş</div>
+            <!-- Navigation links that scroll to sections on the same page -->
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#favorites">My Favorites</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT OF THE PAGE -->
+    <main>
+        <!-- HOME SECTION -->
+        <section id="home" class="section">
+            <div class="section-content">
+                <h1>Welcome to My Website</h1>
+                <p>
+                    Hello! My name is <strong>Sedanur Taş</strong>. I am a 
+                    <strong>Management Information Systems</strong> student.
+                </p>
+                <p>
+                    I created this website as a project for the 
+                    <strong>Internet Technology</strong> course at Opole University of Technology.
+                </p>
+                <p>
+                    I am currently doing an <strong>Erasmus exchange program in Poland</strong>.
+                    This experience helps me meet new people, discover a different culture,
+                    and improve my language skills.
+                </p>
+
+                <!-- First simple JavaScript feature: show favorite genre -->
+                <div class="card">
+                    <h2>My Favorite Genre</h2>
+                    <p id="genreText">
+                        Click the button to see my favorite genre of movies and TV series.
+                    </p>
+                    <button id="showGenreBtn">Show My Favorite Genre</button>
+                </div>
+
+                <!-- Second simple JavaScript feature: show message about English learning -->
+                <div class="card">
+                    <h2>How Movies Help My English</h2>
+                    <p id="englishText">
+                        Click the button to read how watching movies and TV series helps my English.
+                    </p>
+                    <button id="showEnglishBtn">Show English Learning Message</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT ME SECTION -->
+        <section id="about" class="section section-alt">
+            <div class="section-content">
+                <h2>About Me</h2>
+                <p>
+                    My name is <strong>Sedanur Taş</strong>, and I study 
+                    <strong>Management Information Systems</strong>.
+                    I am interested in how technology, data, and business work together.
+                </p>
+                <p>
+                    At the moment, I am taking part in an 
+                    <strong>Erasmus exchange program in Poland</strong>.
+                    Living and studying in another country is a great opportunity to 
+                    improve myself both academically and personally.
+                </p>
+                <p>
+                    I enjoy learning new skills, exploring different cultures, and
+                    meeting people from other countries. I believe that international
+                    experiences help us become more open-minded and confident.
+                </p>
+                <p>
+                    In my free time, my main hobby is watching <strong>movies</strong> and
+                    <strong>TV series</strong>. They are not only a form of entertainment,
+                    but also a way to relax and learn at the same time.
+                </p>
+            </div>
+        </section>
+
+        <!-- FAVORITE MOVIES AND TV SERIES SECTION -->
+        <section id="favorites" class="section">
+            <div class="section-content">
+                <h2>My Favorite Movies and TV Series</h2>
+
+                <h3>Why I Like Movies and TV Series</h3>
+                <p>
+                    I really enjoy watching movies and TV series because they help me
+                    relax after studying and give me a break from everyday stress.
+                    I also like following interesting stories, characters, and 
+                    funny situations.
+                </p>
+                <p>
+                    Another important reason is that they help me 
+                    <strong>improve my English</strong> in a fun and natural way.
+                    By listening to real conversations, jokes, and expressions,
+                    I can learn new words and practice understanding spoken English.
+                </p>
+
+                <h3>Favorite Genre</h3>
+                <ul>
+                    <li><strong>Comedy</strong> – my favorite genre, because it helps me relax and laugh.</li>
+                    <li><strong>Sci-Fi and Animated Movies</strong> – I enjoy creative ideas and colorful worlds.</li>
+                </ul>
+
+                <h3>Favorite TV Series</h3>
+                <div class="cards-container">
+                    <!-- TV series card: Friends -->
+                    <div class="card">
+                        <h4>Friends</h4>
+                        <p>
+                            A classic comedy about a group of friends living in New York City.
+                            I like it because the characters are very different and the humor is simple,
+                            so it is easy to watch and understand, even in English.
+                        </p>
+                    </div>
+
+                    <!-- TV series card: Brooklyn Nine-Nine -->
+                    <div class="card">
+                        <h4>Brooklyn Nine-Nine</h4>
+                        <p>
+                            A funny series about detectives working in a police station.
+                            The show has fast jokes, interesting characters, and a positive atmosphere.
+                        </p>
+                    </div>
+
+                    <!-- TV series card: Modern Family -->
+                    <div class="card">
+                        <h4>Modern Family</h4>
+                        <p>
+                            A comedy about a big, modern family with different lifestyles.
+                            I enjoy how it shows everyday life in a humorous and emotional way.
+                        </p>
+                    </div>
+                </div>
+
+                <h3>Favorite Movies</h3>
+                <div class="cards-container">
+                    <!-- Movie card: Inception -->
+                    <div class="card">
+                        <h4>Inception</h4>
+                        <p>
+                            A science-fiction movie about dreams and reality.
+                            I like it because it is mysterious and makes me think about how the mind works.
+                        </p>
+                    </div>
+
+                    <!-- Movie card: The Prestige -->
+                    <div class="card">
+                        <h4>The Prestige</h4>
+                        <p>
+                            A movie about two magicians and their rivalry.
+                            The story is full of secrets and surprises, and it keeps my attention until the end.
+                        </p>
+                    </div>
+
+                    <!-- Movie card: Ice Age -->
+                    <div class="card">
+                        <h4>Ice Age</h4>
+                        <p>
+                            A funny animated movie about animals during the ice age.
+                            I enjoy the humor and the cute characters, which are perfect for relaxing.
+                        </p>
+                    </div>
+
+                    <!-- Movie card: Zootopia -->
+                    <div class="card">
+                        <h4>Zootopia</h4>
+                        <p>
+                            An animated movie about a city of animals and a rabbit police officer.
+                            It is colorful, entertaining, and also has a positive message about tolerance.
+                        </p>
+                    </div>
+                </div>
+
+                <h3>Learning English Through Movies</h3>
+                <p>
+                    I usually watch movies and series with English audio and subtitles.
+                    This helps me connect the spoken words with their written form.
+                    Over time, I notice that my vocabulary, listening skills, and pronunciation
+                    improve in a natural way.
+                </p>
+                <p>
+                    For me, this is one of the most enjoyable ways to study a language,
+                    because I can learn while doing something I love.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; 2025/2026 · Sedanur Taş · Internet Technology Course Project
+        </p>
+    </footer>
+
+    <!-- Connect the HTML file with the JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

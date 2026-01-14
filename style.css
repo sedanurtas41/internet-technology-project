@@ -1,0 +1,157 @@
+/* 
+   BASIC RESET
+   This removes default margins and paddings from all elements
+   so that our layout is easier to control.
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GLOBAL STYLES FOR THE PAGE */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;   /* light, soft background color */
+    color: #333;                 /* dark text for good readability */
+    line-height: 1.6;            /* space between lines of text */
+}
+
+/* HEADER AND NAVIGATION BAR */
+header {
+    background-color: #4f6fa8;   /* soft blue color for header */
+    color: white;
+}
+
+.navbar {
+    max-width: 1000px;           /* maximum width of content */
+    margin: 0 auto;              /* center the navbar */
+    padding: 1rem;
+    display: flex;               /* place logo and links in a row */
+    align-items: center;         /* vertically center items */
+    justify-content: space-between; /* space between logo and links */
+}
+
+/* Logo text (your name) */
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Navigation links list */
+.nav-links {
+    list-style: none;            /* remove bullet points */
+    display: flex;
+    gap: 1rem;                   /* space between links */
+}
+
+/* Individual navigation links */
+.nav-links a {
+    color: white;
+    text-decoration: none;       /* remove underline */
+    font-size: 0.95rem;
+}
+
+/* Change link style when the mouse is on it */
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* SECTIONS */
+.section {
+    padding: 3rem 1rem;          /* space around each section */
+}
+
+/* Alternate background for some sections */
+.section-alt {
+    background-color: #e3e8f7;   /* slightly darker than main background */
+}
+
+/* Center the main content and limit its width */
+.section-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* HEADINGS */
+h1, h2, h3, h4 {
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+/* Paragraph spacing */
+p {
+    margin-bottom: 0.8rem;
+}
+
+/* Unordered lists (for genres, etc.) */
+ul {
+    margin-left: 1.2rem;         /* indent the list a bit */
+    margin-bottom: 1rem;
+}
+
+/* CARD STYLE (used for favorite items and JS sections) */
+.card {
+    background-color: white;
+    border-radius: 8px;          /* rounded corners */
+    padding: 1rem 1.2rem;
+    margin-top: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); /* small shadow */
+}
+
+/* CONTAINER FOR MULTIPLE CARDS */
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;             /* allow cards to wrap on small screens */
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* Each card inside the container */
+.cards-container .card {
+    flex: 1 1 230px;             /* grow, shrink, minimum width */
+}
+
+/* BUTTON STYLE (used for JavaScript features) */
+button {
+    margin-top: 0.5rem;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    background-color: #4f6fa8;   /* same blue as header */
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #3c5784;   /* slightly darker blue on hover */
+}
+
+/* FOOTER STYLE */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #4f6fa8;
+    color: white;
+    font-size: 0.85rem;
+}
+
+/* 
+   RESPONSIVE DESIGN
+   This part changes the layout on small screens (like phones).
+   max-width: 600px means "when the screen is 600px wide or less".
+*/
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;  /* stack logo and links vertically */
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .nav-links {
+        flex-direction: column;  /* stack links vertically */
+        gap: 0.3rem;
+    }
+}
